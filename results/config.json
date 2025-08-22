@@ -1,0 +1,22 @@
+{
+   "seed": 8,
+   "weights": null,
+   "demo": false,
+   "summary": true,
+   "analyse": null,
+   "model": "AE",
+   "save_dir": "results",
+   "dataset_train": "C:\\Users\\Admin\\Desktop\\cloudgan\\38-cloud\\train/",
+   "dataset_test": "C:\\Users\\Admin\\Desktop\\cloudgan\\38-cloud\\test/",
+   "augmentation": true,
+   "epochs": 64,
+   "batch_size": 64,
+   "workers": 4,
+   "mp": true,
+   "input_res": 256,
+   "activation": "relu",
+   "activation_out": "sigmoid",
+   "optimizer": "Adam",
+   "lr": 0.001,
+   "loss": "BinaryCrossentropy"
+}
